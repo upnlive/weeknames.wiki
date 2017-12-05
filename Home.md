@@ -1,4 +1,4 @@
-If days of the week have names, why don't weeks of the year have names?
+_We have names for days. We have names for months. So why not names for weeks?  _
 
 Our mission here at [Github Weeknames](github.com/upnlive/weeknames) is to help discuss and define the best naming system for allocating names to each week, conforms to international standards for automatic conversions and accessibility when publishing the naming system for the benefit of all.  
 
